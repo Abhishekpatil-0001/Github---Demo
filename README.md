@@ -1,2 +1,3 @@
 # Github---Demo
-This is my First demo
+This is my First Git Repository
+Author - Abhishek Patil
